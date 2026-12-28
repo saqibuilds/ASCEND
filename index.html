@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="lime">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#070709" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="ASCEND" />
+  <meta name="description" content="ASCEND 2.0 — Saqib's clean, personal home fitness, push-up progression, walking and GPS running companion." />
+  <title>ASCEND — Personal Fitness</title>
+
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./icons/favicon.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Minimal Header (download icon removed per ASCEND 2.0 spec) -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M4 19L12 4L14.5 9L9 19H4Z" fill="#F5F5F7"/>
+            <path d="M20 19L12 4L9.5 9L15 19H20Z" fill="var(--accent)"/>
+            <path d="M8.5 19L12 12.2L15.5 19H13L12 16.7L11 19H8.5Z" fill="var(--accent)"/>
+          </svg>
+        </div>
+        <span class="brand-name">ASCEND</span>
+      </div>
+      <div class="topbar-right">
+        <span class="streak-chip" id="header-streak" title="Current streak">0d</span>
+      </div>
+    </header>
+
+    <!-- Main Dynamic View -->
+    <main class="main-content" id="app-main" aria-live="polite"></main>
+
+    <!-- Simple 5-Tab Bottom Navigation -->
+    <nav class="bottom-nav" aria-label="Primary navigation">
+      <button class="nav-item active" data-nav="home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M9 22V12h6v10"/></svg>
+        <span>HOME</span>
+      </button>
+      <button class="nav-item" data-nav="workout">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg>
+        <span>WORKOUT</span>
+      </button>
+      <button class="nav-item" data-nav="activity">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="5" r="2"/><path d="m7 18 3-5 3 2 4-5"/><path d="M10 13 8 9l4-1 3 3 3 1"/></svg>
+        <span>ACTIVITY</span>
+      </button>
+      <button class="nav-item" data-nav="progress">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 3 5-6"/></svg>
+        <span>PROGRESS</span>
+      </button>
+      <button class="nav-item" data-nav="profile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg>
+        <span>PROFILE</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Modal / Sheet Root -->
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+
+  <!-- Core Scripts (zero build step; GitHub Pages & offline ready) -->
+  <script src="./js/data.js"></script>
+  <script src="./js/store.js"></script>
+  <script src="./js/audio.js"></script>
+  <script src="./js/charts.js"></script>
+  <script src="./js/illustrations.js"></script>
+  <script src="./js/running.js"></script>
+  <script src="./js/views/home.js"></script>
+  <script src="./js/views/workout.js"></script>
+  <script src="./js/views/activity.js"></script>
+  <script src="./js/views/progress.js"></script>
+  <script src="./js/views/profile.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
